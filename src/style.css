@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+/* Navbar */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.nav a {
+  margin: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: cyan;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 100px;
+}
+
+.hero h1 {
+  font-size: 50px;
+  text-shadow: 0 0 20px cyan;
+}
+
+/* Glass effect */
+.glass {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  margin: 20px;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+/* Skills */
+.skills span {
+  margin: 10px;
+  padding: 10px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.skills span:hover {
+  background: cyan;
+  transform: scale(1.2);
+}
+
+/* Projects */
+.projects {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 15px;
+}
+
+/* Buttons */
+.buttons button {
+  margin: 10px;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: cyan;
+}
